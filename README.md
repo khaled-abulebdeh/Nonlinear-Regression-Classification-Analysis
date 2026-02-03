@@ -18,7 +18,7 @@ choices affect performance and overfitting.
 Model a noisy nonlinear function:
 
 \[
-y = \sin(5\pi x) + \epsilon
+y = sin(5πx) + ε
 \]
 
 using two approaches:
